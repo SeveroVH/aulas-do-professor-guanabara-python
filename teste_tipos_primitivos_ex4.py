@@ -1,0 +1,10 @@
+
+a = input('insira um valor: ')
+print("esse tipo primitivo possui o valor", type(a))
+print('esse tipo primitivo é um alpha?', a.isalpha())
+print('esse tipo primitivo é numérico? ', a.isnumeric())
+print('esse tipo primitivo é composto somente de espaços vazios?', a.isspace())
+print('esse tipo primitivo é composto inteiramente de letras maiúsculas?', a.isupper())
+print('esse tipo primitivo é composto inteiramente de letras minúsculas?', a.islower())
+print('esse tipo primitivo tem algum digito?', a.isdigit())
+print('esse tipo primitivo é composto de letras do alfabeto e números?', a.isalnum())
